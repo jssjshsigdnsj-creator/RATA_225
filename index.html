@@ -4,428 +4,332 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>راتا ۲۲۵ | فروشگاه اینترنتی</title>
-
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Tahoma, Arial, sans-serif;
-  background: #f4f8fc;
-  color: #18324d;
-}
-
-header {
-  background: #123b63;
-  color: white;
-  padding: 15px 20px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.logo img {
-  width: 65px;
-  height: 65px;
-  object-fit: contain;
-  border-radius: 10px;
-  background: white;
-}
-
-.logo h2 {
-  margin: 0;
-  font-size: 22px;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.hero {
-  text-align: center;
-  padding: 55px 20px;
-  background: linear-gradient(135deg, #dcecff, #ffffff);
-}
-
-.hero h1 {
-  color: #123b63;
-  font-size: 30px;
-}
-
-.hero p {
-  line-height: 2;
-}
-
-.section {
-  padding: 30px 15px;
-  max-width: 1100px;
-  margin: auto;
-}
-
-.section h2 {
-  text-align: center;
-  color: #123b63;
-  margin-bottom: 25px;
-}
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.product {
-  background: white;
-  border-radius: 14px;
-  padding: 15px;
-  text-align: center;
-  box-shadow: 0 3px 12px #00000012;
-}
-
-.product img {
-  width: 100%;
-  height: 190px;
-  object-fit: contain;
-  background: #f4f8fc;
-  border-radius: 10px;
-}
-
-.product h3 {
-  font-size: 17px;
-}
-
-.price {
-  color: #145b91;
-  font-weight: bold;
-  margin: 15px 0;
-}
-
-button {
-  background: #145b91;
-  color: white;
-  border: none;
-  padding: 11px 18px;
-  border-radius: 8px;
-  cursor: pointer;
-  font-family: inherit;
-  font-size: 14px;
-}
-
-button:hover {
-  background: #0c365b;
-}
-
-.cart-box, .checkout-box {
-  background: white;
-  border-radius: 14px;
-  padding: 20px;
-  margin-top: 20px;
-  box-shadow: 0 3px 12px #00000012;
-}
-
-.cart-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  border-bottom: 1px solid #eee;
-  padding: 12px 0;
-}
-
-.remove {
-  background: #b83232;
-  padding: 7px 10px;
-}
-
-input, textarea {
-  width: 100%;
-  padding: 12px;
-  margin: 8px 0 15px;
-  border: 1px solid #ccd8e3;
-  border-radius: 8px;
-  font-family: inherit;
-  font-size: 14px;
-}
-
-textarea {
-  min-height: 90px;
-  resize: vertical;
-}
-
-footer {
-  text-align: center;
-  background: #123b63;
-  color: white;
-  padding: 25px 15px;
-  line-height: 2;
-  margin-top: 40px;
-}
-
-.total {
-  font-size: 18px;
-  font-weight: bold;
-  color: #123b63;
-  margin: 20px 0;
-}
-
-@media(max-width: 500px) {
-  header {
-    justify-content: center;
-  }
-
-  .hero h1 {
-    font-size: 23px;
-  }
-
-  nav {
-    justify-content: center;
-  }
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f4f8fc;color:#172b4d;line-height:1.8}
+header{background:#102e59;color:white;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:65px;height:65px;object-fit:contain;background:white;border-radius:12px}
+.brand h1{font-size:23px;margin:0}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{color:white;text-decoration:none;padding:7px 10px;border-radius:8px;font-size:13px}
+nav a:hover{background:#28558c}
+.hero{background:linear-gradient(130deg,#102e59,#2865a5);color:white;text-align:center;padding:55px 15px}
+.hero h2{font-size:30px;margin:0 0 12px}
+.hero p{margin:5px;font-size:15px}
+.container{max-width:1100px;margin:auto;padding:28px 16px}
+.section-title{text-align:center;color:#102e59;margin:10px 0 25px;font-size:24px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.product{background:white;border-radius:15px;padding:14px;text-align:center;box-shadow:0 3px 14px #102e5912}
+.product img{width:100%;height:190px;object-fit:contain;border-radius:10px;background:#edf3f9}
+.placeholder{height:190px;background:#e8f0fa;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:65px}
+.product h3{font-size:16px;margin:12px 0 5px}
+.price{color:#1763a5;font-weight:bold;margin:8px}
+button{border:0;border-radius:9px;padding:10px 16px;cursor:pointer;font-family:inherit;font-size:14px}
+.primary{background:#155da0;color:white}
+.primary:hover{background:#0d4174}
+.secondary{background:#e5eff9;color:#123d68}
+.danger{background:#ffe9e9;color:#a22}
+.panel{background:white;border-radius:15px;padding:20px;margin-top:22px;box-shadow:0 3px 14px #102e5910}
+.cart-item{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #e8edf3;padding:10px 0;flex-wrap:wrap}
+.cart-item button{padding:5px 10px}
+.total{font-size:19px;font-weight:bold;color:#155da0;margin-top:15px}
+input,textarea{width:100%;padding:12px;border:1px solid #cbd8e6;border-radius:9px;font-family:inherit;margin:7px 0 13px;background:#fff}
+label{font-size:14px;font-weight:bold}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.order{border:1px solid #e0e9f2;border-radius:10px;padding:12px;margin:10px 0;background:#f9fbfe}
+.order small{color:#52657b}
+footer{background:#102e59;color:white;padding:30px 16px;text-align:center;margin-top:35px}
+footer a{color:#d8eaff}
+.contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:15px}
+.contact a,.contact button{background:#fff;color:#123d68;text-decoration:none;padding:10px 15px;border-radius:9px}
+.note{font-size:12px;color:#687b90}
+.empty{text-align:center;color:#78899c;padding:20px}
+@media(max-width:600px){
+ header{justify-content:center;text-align:center}
+ nav{justify-content:center}
+ .hero h2{font-size:24px}
+ .container{padding:20px 12px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">
+  <div class="brand">
     <img src="IMG_20261223_234447_628.jpg" alt="لوگوی راتا ۲۲۵">
-    <h2>راتا ۲۲۵</h2>
+    <h1>راتا ۲۲۵</h1>
   </div>
-
   <nav>
     <a href="#home">خانه</a>
     <a href="#products">محصولات</a>
     <a href="#cart">سبد خرید</a>
     <a href="#checkout">ثبت سفارش</a>
+    <a href="#orders">سفارش‌های ثبت‌شده</a>
   </nav>
 </header>
 
 <section class="hero" id="home">
-  <h1>به فروشگاه راتا ۲۲۵ خوش آمدید</h1>
-  <p>
-    روش نوین، ایده جدید، تلاش مجدانه، ارزش والا
-  </p>
-  <a href="#products">
-    <button>مشاهده محصولات</button>
-  </a>
+  <h2>به فروشگاه راتا ۲۲۵ خوش آمدید</h2>
+  <p>روش نوین، ایده جدید، تلاش مجدانه، ارزش والا</p>
+  <p>زیبایی و کیفیت را با ما تجربه کنید.</p>
+  <a href="#products"><button class="secondary" style="margin-top:15px">مشاهده محصولات</button></a>
 </section>
 
-<section class="section" id="products">
-  <h2>محصولات فروشگاه</h2>
-  <div class="products" id="productList"></div>
-</section>
+<main class="container">
+  <section id="products">
+    <h2 class="section-title">محصولات فروشگاه</h2>
+    <div class="products" id="productList"></div>
+  </section>
 
-<section class="section" id="cart">
-  <h2>سبد خرید شما</h2>
-  <div class="cart-box">
-    <div id="cartItems">سبد خرید شما خالی است.</div>
+  <section class="panel" id="cart">
+    <h2 class="section-title">سبد خرید شما</h2>
+    <div id="cartItems"><p class="empty">سبد خرید شما خالی است.</p></div>
     <div class="total" id="cartTotal">مجموع: ۰ تومان</div>
-    <a href="#checkout">
-      <button>ادامه و ثبت سفارش</button>
-    </a>
-  </div>
-</section>
+    <div class="actions">
+      <button class="primary" onclick="goCheckout()">ادامه و ثبت سفارش</button>
+      <button class="danger" onclick="clearCart()">خالی کردن سبد</button>
+    </div>
+  </section>
 
-<section class="section" id="checkout">
-  <h2>اطلاعات ثبت سفارش</h2>
+  <section class="panel" id="checkout">
+    <h2 class="section-title">ثبت سفارش</h2>
+    <p>لطفاً اطلاعات خود را وارد کنید. اطلاعات تماس فقط برای آماده‌سازی پیام سفارش استفاده می‌شود.</p>
+    <label for="customerName">نام و نام خانوادگی</label>
+    <input id="customerName" type="text" placeholder="نام شما">
+    <label for="customerPhone">شماره تماس</label>
+    <input id="customerPhone" type="tel" placeholder="شماره موبایل">
+    <label for="customerAddress">آدرس تحویل</label>
+    <textarea id="customerAddress" rows="3" placeholder="آدرس کامل تحویل سفارش"></textarea>
+    <p class="note">بعد از انتخاب روش ارسال، پیام سفارش آماده می‌شود. برای ارسال نهایی باید دکمه ارسال را در پیام‌رسان بزنید.</p>
+    <div class="actions">
+      <button class="primary" onclick="sendWhatsApp()">ارسال سفارش با واتساپ</button>
+      <button class="secondary" onclick="shareOrder('eitaa')">ارسال با ایتا</button>
+      <button class="secondary" onclick="shareOrder('rubika')">ارسال با روبیکا</button>
+    </div>
+  </section>
 
-  <div class="checkout-box">
-    <label>نام و نام خانوادگی</label>
-    <input type="text" id="customerName" placeholder="نام خود را وارد کنید">
-
-    <label>شماره موبایل</label>
-    <input type="tel" id="customerPhone" placeholder="مثلاً 09123456789">
-
-    <label>آدرس کامل</label>
-    <textarea id="customerAddress" placeholder="آدرس محل تحویل را وارد کنید"></textarea>
-
-    <button onclick="sendOrder()">ارسال سفارش به واتساپ</button>
-
-    <p>
-      پس از زدن دکمه، جزئیات سفارش در واتساپ باز می‌شود.
-      برای نهایی شدن سفارش، پیام را در واتساپ ارسال کنید.
-    </p>
-  </div>
-</section>
+  <section class="panel" id="orders">
+    <h2 class="section-title">سفارش‌های ثبت‌شده</h2>
+    <p class="note">در این بخش فقط کد سفارش، محصولات، تعداد و مبلغ نمایش داده می‌شود.</p>
+    <div id="orderList"></div>
+  </section>
+</main>
 
 <footer>
-  <h3>فروشگاه اینترنتی راتا ۲۲۵</h3>
+  <h2>راه‌های ارتباطی با ما</h2>
+  <p>فروشگاه اینترنتی راتا ۲۲۵</p>
+  <div class="contact">
+    <a href="tel:09158249201">تماس: 09158249201</a>
+    <a href="https://wa.me/989158249201" target="_blank">واتساپ</a>
+    <button onclick="shareOrder('eitaa')">اشتراک‌گذاری برای ایتا</button>
+    <button onclick="shareOrder('rubika')">اشتراک‌گذاری برای روبیکا</button>
+  </div>
   <p>روش نوین، ایده جدید، تلاش مجدانه، ارزش والا</p>
-  <p>با سپاس از اعتماد شما ❤️</p>
+  <p class="note" style="color:#d8eaff">تمام حقوق برای راتا ۲۲۵ محفوظ است.</p>
 </footer>
 
 <script>
 const products = [
-  {
-    id: 1,
-    name: "سرویس آرکوپال گلدار",
-    price: 2500000,
-    image: ""
-  },
-  {
-    id: 2,
-    name: "سرویس سفید کلاسیک",
-    price: 3200000,
-    image: ""
-  },
-  {
-    id: 3,
-    name: "ست فنجان و نعلبکی",
-    price: 850000,
-    image: ""
-  },
-  {
-    id: 4,
-    name: "ظروف پذیرایی",
-    price: 1200000,
-    image: ""
-  },
-  {
-    id: 5,
-    name: "سرویس ظروف نگین طوسی",
-    price: 4300000,
-    image: "IMG_20261223_234754_648.jpg"
-  }
+ {id:1,name:"سرویس آرکوپال گلدار",price:2500000,emoji:"🌸"},
+ {id:2,name:"سرویس سفید کلاسیک",price:3200000,emoji:"🍽️"},
+ {id:3,name:"ست فنجان و نعلبکی",price:850000,emoji:"☕"},
+ {id:4,name:"ظروف پذیرایی",price:1200000,emoji:"🥣"},
+ {id:5,name:"سرویس ظروف نگین طوسی",price:4300000,image:"IMG_20261223_234754_648.jpg"}
 ];
 
-let cart = [];
+let cart = JSON.parse(localStorage.getItem("rata225_cart") || "[]");
 
-function formatPrice(price) {
-  return price.toLocaleString("fa-IR") + " تومان";
+function money(number){
+ return Number(number).toLocaleString("fa-IR") + " تومان";
 }
 
-function showProducts() {
-  const list = document.getElementById("productList");
-
-  list.innerHTML = products.map(product => `
-    <div class="product">
-      <img
-        src="${product.image || 'https://placehold.co/400x300?text=RATA+225'}"
-        alt="${product.name}"
-      >
-      <h3>${product.name}</h3>
-      <div class="price">${formatPrice(product.price)}</div>
-      <button onclick="addToCart(${product.id})">
-        افزودن به سبد خرید
-      </button>
-    </div>
-  `).join("");
+function saveCart(){
+ localStorage.setItem("rata225_cart",JSON.stringify(cart));
+ renderCart();
 }
 
-function addToCart(id) {
-  const product = products.find(item => item.id === id);
-  const existing = cart.find(item => item.id === id);
+function renderProducts(){
+ const box=document.getElementById("productList");
+ box.innerHTML="";
+ products.forEach(p=>{
+  const visual=p.image
+   ? `<img src="${p.image}" alt="${p.name}">`
+   : `<div class="placeholder">${p.emoji}</div>`;
+  box.innerHTML+=`
+   <article class="product">
+    ${visual}
+    <h3>${p.name}</h3>
+    <div class="price">${money(p.price)}</div>
+    <button class="primary" onclick="addToCart(${p.id})">افزودن به سبد خرید</button>
+   </article>`;
+ });
+}
 
-  if (existing) {
-    existing.quantity++;
-  } else {
-    cart.push({...product, quantity: 1});
+function addToCart(id){
+ const found=cart.find(x=>x.id===id);
+ if(found) found.qty++;
+ else cart.push({id,qty:1});
+ saveCart();
+ alert("محصول به سبد خرید اضافه شد.");
+}
+
+function renderCart(){
+ const box=document.getElementById("cartItems");
+ if(!cart.length){
+  box.innerHTML='<p class="empty">سبد خرید شما خالی است.</p>';
+  document.getElementById("cartTotal").textContent="مجموع: ۰ تومان";
+  return;
+ }
+ let total=0;
+ box.innerHTML="";
+ cart.forEach(item=>{
+  const p=products.find(x=>x.id===item.id);
+  if(!p)return;
+  total+=p.price*item.qty;
+  box.innerHTML+=`
+   <div class="cart-item">
+    <span>${p.name}<br><small>${money(p.price)}</small></span>
+    <span>
+     <button class="secondary" onclick="changeQty(${p.id},1)">+</button>
+     ${item.qty.toLocaleString("fa-IR")}
+     <button class="secondary" onclick="changeQty(${p.id},-1)">−</button>
+    </span>
+    <strong>${money(p.price*item.qty)}</strong>
+   </div>`;
+ });
+ document.getElementById("cartTotal").textContent="مجموع: "+money(total);
+}
+
+function changeQty(id,change){
+ const item=cart.find(x=>x.id===id);
+ if(!item)return;
+ item.qty+=change;
+ if(item.qty<=0)cart=cart.filter(x=>x.id!==id);
+ saveCart();
+}
+
+function clearCart(){
+ if(!cart.length)return;
+ if(confirm("سبد خرید خالی شود؟")){
+  cart=[];
+  saveCart();
+ }
+}
+
+function goCheckout(){
+ if(!cart.length){alert("سبد خرید خالی است.");return;}
+ location.hash="checkout";
+}
+
+function getTotal(){
+ return cart.reduce((sum,item)=>{
+  const p=products.find(x=>x.id===item.id);
+  return sum+(p?p.price*item.qty:0);
+ },0);
+}
+
+function getOrderMessage(order){
+ const lines=order.items.map(item=>
+  `${item.name} - تعداد: ${item.qty} - مبلغ: ${money(item.price*item.qty)}`
+ ).join("\n");
+ return `سلام، سفارش جدید از فروشگاه راتا ۲۲۵\nکد سفارش: ${order.code}\n\n${lines}\n\nمبلغ کل: ${money(order.total)}\n\nنام مشتری: ${order.customer}\nشماره تماس: ${order.phone}\nآدرس: ${order.address}`;
+}
+
+function createOrder(){
+ if(!cart.length){alert("ابتدا محصولی به سبد خرید اضافه کنید.");return null;}
+ const customer=document.getElementById("customerName").value.trim();
+ const phone=document.getElementById("customerPhone").value.trim();
+ const address=document.getElementById("customerAddress").value.trim();
+ if(!customer||!phone||!address){
+  alert("لطفاً نام، شماره تماس و آدرس را کامل وارد کنید.");
+  return null;
+ }
+ const code="R225-"+Date.now().toString().slice(-8);
+ const items=cart.map(item=>{
+  const p=products.find(x=>x.id===item.id);
+  return {id:p.id,name:p.name,price:p.price,qty:item.qty};
+ });
+ const order={
+  code,
+  items,
+  total:getTotal(),
+  customer,
+  phone,
+  address,
+  date:new Date().toLocaleString("fa-IR")
+ };
+ // فقط خلاصه غیرشخصی سفارش در فهرست ثبت‌شده ذخیره می‌شود.
+ const publicOrder={
+  code:order.code,
+  items:order.items,
+  total:order.total,
+  date:order.date
+ };
+ const orders=JSON.parse(localStorage.getItem("rata225_orders")||"[]");
+ orders.unshift(publicOrder);
+ localStorage.setItem("rata225_orders",JSON.stringify(orders));
+ cart=[];
+ saveCart();
+ renderOrders();
+ return order;
+}
+
+function sendWhatsApp(){
+ const order=createOrder();
+ if(!order)return;
+ const message=getOrderMessage(order);
+ const url="https://wa.me/989158249201?text="+encodeURIComponent(message);
+ window.open(url,"_blank");
+ alert("پیام سفارش آماده شد. در واتساپ دکمه ارسال را بزنید.");
+}
+
+async function shareOrder(platform){
+ const order=createOrder();
+ if(!order)return;
+ const message=getOrderMessage(order);
+ try{
+  if(navigator.share){
+   await navigator.share({title:"سفارش راتا ۲۲۵",text:message});
+  }else if(navigator.clipboard){
+   await navigator.clipboard.writeText(message);
+   alert("متن سفارش کپی شد. پیام‌رسان را باز کنید و متن را در گفت‌وگو با فروشگاه بچسبانید.");
+   window.open(platform==="eitaa"?"https://eitaa.com":"https://rubika.ir","_blank");
+  }else{
+   prompt("متن سفارش را کپی کنید:",message);
   }
-
-  showCart();
-  alert("محصول به سبد خرید اضافه شد.");
+ }catch(error){
+  if(error.name!=="AbortError"){
+   alert("اشتراک‌گذاری انجام نشد. دوباره تلاش کنید.");
+  }
+ }
 }
 
-function removeItem(id) {
-  cart = cart.filter(item => item.id !== id);
-  showCart();
+function renderOrders(){
+ const box=document.getElementById("orderList");
+ const orders=JSON.parse(localStorage.getItem("rata225_orders")||"[]");
+ if(!orders.length){
+  box.innerHTML='<p class="empty">هنوز سفارشی ثبت نشده است.</p>';
+  return;
+ }
+ box.innerHTML="";
+ orders.forEach(order=>{
+  const items=order.items.map(item=>
+   `<li>${item.name} — تعداد: ${item.qty.toLocaleString("fa-IR")}</li>`
+  ).join("");
+  box.innerHTML+=`
+   <div class="order">
+    <strong>کد سفارش: ${order.code}</strong>
+    <ul>${items}</ul>
+    <strong>مبلغ: ${money(order.total)}</strong><br>
+    <small>تاریخ ثبت: ${order.date}</small>
+   </div>`;
+ });
 }
 
-function showCart() {
-  const cartItems = document.getElementById("cartItems");
-  const cartTotal = document.getElementById("cartTotal");
-
-  if (cart.length === 0) {
-    cartItems.innerHTML = "سبد خرید شما خالی است.";
-    cartTotal.innerHTML = "مجموع: ۰ تومان";
-    return;
-  }
-
-  cartItems.innerHTML = cart.map(item => `
-    <div class="cart-item">
-      <div>
-        ${item.name}<br>
-        تعداد: ${item.quantity}<br>
-        ${formatPrice(item.price * item.quantity)}
-      </div>
-      <button class="remove" onclick="removeItem(${item.id})">
-        حذف
-      </button>
-    </div>
-  `).join("");
-
-  const total = cart.reduce(
-    (sum, item) => sum + item.price * item.quantity, 0
-  );
-
-  cartTotal.innerHTML = "مجموع: " + formatPrice(total);
-}
-
-function sendOrder() {
-  if (cart.length === 0) {
-    alert("سبد خرید شما خالی است.");
-    return;
-  }
-
-  const name = document.getElementById("customerName").value.trim();
-  const phone = document.getElementById("customerPhone").value.trim();
-  const address = document.getElementById("customerAddress").value.trim();
-
-  if (!name || !phone || !address) {
-    alert("لطفاً تمام اطلاعات را وارد کنید.");
-    return;
-  }
-
-  if (!/^09\d{9}$/.test(phone)) {
-    alert("شماره موبایل باید ۱۱ رقم و با ۰۹ شروع شود.");
-    return;
-  }
-
-  const total = cart.reduce(
-    (sum, item) => sum + item.price * item.quantity, 0
-  );
-
-  let message = "سلام، سفارش جدید از فروشگاه راتا ۲۲۵ دارم.\n\n";
-  message += "نام: " + name + "\n";
-  message += "موبایل: " + phone + "\n";
-  message += "آدرس: " + address + "\n\n";
-  message += "محصولات سفارش:\n";
-
-  cart.forEach(item => {
-    message += "- " + item.name +
-      " | تعداد: " + item.quantity +
-      " | قیمت: " + formatPrice(item.price * item.quantity) + "\n";
-  });
-
-  message += "\nمبلغ کل: " + formatPrice(total);
-
-  const whatsappURL =
-    "https://wa.me/989381249362?text=" + encodeURIComponent(message);
-
-  window.location.href = whatsappURL;
-}
-
-showProducts();
-showCart();
+renderProducts();
+renderCart();
+renderOrders();
 </script>
-
 </body>
 </html>
